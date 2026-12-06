@@ -1,0 +1,23 @@
+import Action from "./actions/Actions";
+import Date from "./date/Date";
+
+const TypeSpace = () => {
+  return (
+    <div className="h-screen border border-red-500">
+      <textarea
+        className="h-4/6 w-full border-none outline-none 
+      caret-primary
+      bg-transparent 
+      p-6 
+      text-base 
+      text-gray-800 
+      placeholder:text-gray-400"
+        placeholder="Start writing..."
+      ></textarea>
+      <Action />
+      <Date />
+    </div>
+  );
+};
+
+export default TypeSpace;
