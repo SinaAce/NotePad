@@ -3,7 +3,7 @@ import Date from "./date/Date";
 
 const TypeSpace = () => {
   return (
-    <div className="h-screen border border-red-500">
+    <div className="h-screen border border-red-500 mt-1 rounded-lg">
       <textarea
         className="h-4/6 w-full border-none outline-none 
       caret-primary
